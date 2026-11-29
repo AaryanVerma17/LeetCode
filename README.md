@@ -63,3 +63,80 @@ Total Problems Solved: **59**
 | 57 | Add Two Numbers | PY | [Code](2-add-two-numbers/add-two-numbers.py) |
 | 58 | Count Servers That Communicate | PY | [Code](1396-count-servers-that-communicate/count-servers-that-communicate.py) |
 | 59 | Minimum Number Of Changes To Make Binary String Beautiful | PY | [Code](3174-minimum-number-of-changes-to-make-binary-string-beautiful/minimum-number-of-changes-to-make-binary-string-beautiful.py) |
+
+
+<!-- START_SOLUTIONS -->
+**LeetCode Profile Solved:** 69 | **Synced in Repo:** 69
+
+| # | Problem | Solution | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Two Sum](https://leetcode.comtwo-sum/) | [Code](./1-two-sum) | Python 3 |
+| 2 | [Add Two Numbers](https://leetcode.comadd-two-numbers/) | [Code](./2-add-two-numbers) | Python 3 |
+| 7 | [Reverse Integer](https://leetcode.comreverse-integer/) | [Code](./7-reverse-integer) | Python 3 |
+| 9 | [Palindrome Number](https://leetcode.compalindrome-number/) | [Code](./9-palindrome-number) | Python 3 |
+| 13 | [Roman To Integer](https://leetcode.comroman-to-integer/) | [Code](./13-roman-to-integer) | Python 3 |
+| 21 | [Merge Two Sorted Lists](https://leetcode.commerge-two-sorted-lists/) | [Code](./21-merge-two-sorted-lists) | Python 3 |
+| 43 | [Multiply Strings](https://leetcode.commultiply-strings/) | [Code](./43-multiply-strings) | Python 3 |
+| 50 | [Powx N](https://leetcode.compowx-n/) | [Code](./50-powx-n) | Python 3 |
+| 66 | [Plus One](https://leetcode.complus-one/) | [Code](./66-plus-one) | Python 3 |
+| 125 | [Valid Palindrome](https://leetcode.comvalid-palindrome/) | [Code](./125-valid-palindrome) | Python 3 |
+| 141 | [Linked List Cycle](https://leetcode.comlinked-list-cycle/) | [Code](./141-linked-list-cycle) | Python 3 |
+| 175 | [Combine Two Tables](https://leetcode.comcombine-two-tables/) | [Code](./175-combine-two-tables) | MySQL |
+| 176 | [Second Highest Salary](https://leetcode.comsecond-highest-salary/) | [Code](./176-second-highest-salary) | MySQL |
+| 180 | [Consecutive Numbers](https://leetcode.comconsecutive-numbers/) | [Code](./180-consecutive-numbers) | MySQL |
+| 182 | [Duplicate Emails](https://leetcode.comduplicate-emails/) | [Code](./182-duplicate-emails) | MySQL |
+| 183 | [Customers Who Never Order](https://leetcode.comcustomers-who-never-order/) | [Code](./183-customers-who-never-order) | MySQL |
+| 196 | [Delete Duplicate Emails](https://leetcode.comdelete-duplicate-emails/) | [Code](./196-delete-duplicate-emails) | MySQL |
+| 206 | [Reverse Linked List](https://leetcode.comreverse-linked-list/) | [Code](./206-reverse-linked-list) | Python 3 |
+| 217 | [Contains Duplicate](https://leetcode.comcontains-duplicate/) | [Code](./217-contains-duplicate) | Python 3 |
+| 231 | [Power Of Two](https://leetcode.compower-of-two/) | [Code](./231-power-of-two) | Python 3 |
+| 242 | [Valid Anagram](https://leetcode.comvalid-anagram/) | [Code](./242-valid-anagram) | Python 3 |
+| 326 | [Power Of Three](https://leetcode.compower-of-three/) | [Code](./326-power-of-three) | Python 3 |
+| 342 | [Power Of Four](https://leetcode.compower-of-four/) | [Code](./342-power-of-four) | Python 3 |
+| 371 | [Sum Of Two Integers](https://leetcode.comsum-of-two-integers/) | [Code](./371-sum-of-two-integers) | Python 3 |
+| 453 | [Minimum Moves To Equal Array Elements](https://leetcode.comminimum-moves-to-equal-array-elements/) | [Code](./453-minimum-moves-to-equal-array-elements) | Java |
+| 462 | [Minimum Moves To Equal Array Elements Ii](https://leetcode.comminimum-moves-to-equal-array-elements-ii/) | [Code](./462-minimum-moves-to-equal-array-elements-ii) | Java |
+| 577 | [Employee Bonus](https://leetcode.comemployee-bonus/) | [Code](./577-employee-bonus) | MySQL |
+| 586 | [Customer Placing The Largest Number Of Orders](https://leetcode.comcustomer-placing-the-largest-number-of-orders/) | [Code](./586-customer-placing-the-largest-number-of-orders) | MySQL |
+| 595 | [Big Countries](https://leetcode.combig-countries/) | [Code](./595-big-countries) | MySQL |
+| 596 | [Classes With At Least 5 Students](https://leetcode.comclasses-with-at-least-5-students/) | [Code](./596-classes-with-at-least-5-students) | MySQL |
+| 792 | [Binary Search](https://leetcode.combinary-search/) | [Code](./792-binary-search) | Python 3 |
+| 1396 | [Count Servers That Communicate](https://leetcode.comcount-servers-that-communicate/) | [Code](./1396-count-servers-that-communicate) | Python 3 |
+| 1477 | [Product Of The Last K Numbers](https://leetcode.comproduct-of-the-last-k-numbers/) | [Code](./1477-product-of-the-last-k-numbers) | Python 3 |
+| 1486 | [Find The Distance Value Between Two Arrays](https://leetcode.comfind-the-distance-value-between-two-arrays/) | [Code](./1486-find-the-distance-value-between-two-arrays) | Python 3 |
+| 1631 | [Number Of Sub Arrays With Odd Sum](https://leetcode.comnumber-of-sub-arrays-with-odd-sum/) | [Code](./1631-number-of-sub-arrays-with-odd-sum) | Python 3 |
+| 1710 | [Find Servers That Handled Most Number Of Requests](https://leetcode.comfind-servers-that-handled-most-number-of-requests/) | [Code](./1710-find-servers-that-handled-most-number-of-requests) | Python 3 |
+| 2012 | [Process Tasks Using Servers](https://leetcode.comprocess-tasks-using-servers/) | [Code](./2012-process-tasks-using-servers) | Python 3 |
+| 2198 | [Process Restricted Friend Requests](https://leetcode.comprocess-restricted-friend-requests/) | [Code](./2198-process-restricted-friend-requests) | Python 3 |
+| 2210 | [Find Target Indices After Sorting Array](https://leetcode.comfind-target-indices-after-sorting-array/) | [Code](./2210-find-target-indices-after-sorting-array) | Python 3 |
+| 2243 | [Check If All As Appears Before All Bs](https://leetcode.comcheck-if-all-as-appears-before-all-bs/) | [Code](./2243-check-if-all-as-appears-before-all-bs) | Python 3 |
+| 2361 | [Calculate Digit Sum Of A String](https://leetcode.comcalculate-digit-sum-of-a-string/) | [Code](./2361-calculate-digit-sum-of-a-string) | Python 3 |
+| 2383 | [Add Two Integers](https://leetcode.comadd-two-integers/) | [Code](./2383-add-two-integers) | Python 3 |
+| 2496 | [Count Days Spent Together](https://leetcode.comcount-days-spent-together/) | [Code](./2496-count-days-spent-together) | Python 3 |
+| 2706 | [Minimum Score By Changing Two Elements](https://leetcode.comminimum-score-by-changing-two-elements/) | [Code](./2706-minimum-score-by-changing-two-elements) | Python 3 |
+| 2833 | [Count Zero Request Servers](https://leetcode.comcount-zero-request-servers/) | [Code](./2833-count-zero-request-servers) | Python 3 |
+| 2879 | [Minimum Changes To Make K Semi Palindromes](https://leetcode.comminimum-changes-to-make-k-semi-palindromes/) | [Code](./2879-minimum-changes-to-make-k-semi-palindromes) | Python 3 |
+| 3172 | [Divisible And Non Divisible Sums Difference](https://leetcode.comdivisible-and-non-divisible-sums-difference/) | [Code](./3172-divisible-and-non-divisible-sums-difference) | Unknown |
+| 3174 | [Minimum Number Of Changes To Make Binary String Beautiful](https://leetcode.comminimum-number-of-changes-to-make-binary-string-beautiful/) | [Code](./3174-minimum-number-of-changes-to-make-binary-string-beautiful) | Python 3 |
+| 3298 | [Maximize Consecutive Elements In An Array After Modification](https://leetcode.commaximize-consecutive-elements-in-an-array-after-modification/) | [Code](./3298-maximize-consecutive-elements-in-an-array-after-modification) | Python 3 |
+| 3372 | [Longest Strictly Increasing Or Strictly Decreasing Subarray](https://leetcode.comlongest-strictly-increasing-or-strictly-decreasing-subarray/) | [Code](./3372-longest-strictly-increasing-or-strictly-decreasing-subarray) | Python 3 |
+| 3576 | [Find Subtree Sizes After Changes](https://leetcode.comfind-subtree-sizes-after-changes/) | [Code](./3576-find-subtree-sizes-after-changes) | Python 3 |
+| 3625 | [Stone Removal Game](https://leetcode.comstone-removal-game/) | [Code](./3625-stone-removal-game) | Python 3 |
+| 3644 | [Minimum Positive Sum Subarray](https://leetcode.comminimum-positive-sum-subarray/) | [Code](./3644-minimum-positive-sum-subarray) | Python 3 |
+| 3674 | [Count Non Decreasing Subarrays After K Operations](https://leetcode.comcount-non-decreasing-subarrays-after-k-operations/) | [Code](./3674-count-non-decreasing-subarrays-after-k-operations) | Python 3 |
+| 3702 | [Maximum Subarray With Equal Products](https://leetcode.commaximum-subarray-with-equal-products/) | [Code](./3702-maximum-subarray-with-equal-products) | Python 3 |
+| 3717 | [Minimum Operations To Make Elements Within K Subarrays Equal](https://leetcode.comminimum-operations-to-make-elements-within-k-subarrays-equal/) | [Code](./3717-minimum-operations-to-make-elements-within-k-subarrays-equal) | Java |
+| 3742 | [Maximum Number Of Items From Sale I](https://leetcode.commaximum-number-of-items-from-sale-i/) | [Code](./3742-maximum-number-of-items-from-sale-i) | Python 3 |
+| 3745 | [Maximum Number Of Items From Sale Ii](https://leetcode.commaximum-number-of-items-from-sale-ii/) | [Code](./3745-maximum-number-of-items-from-sale-ii) | Python 3 |
+| 3811 | [Reverse Degree Of A String](https://leetcode.comreverse-degree-of-a-string/) | [Code](./3811-reverse-degree-of-a-string) | Python 3 |
+| 3823 | [Count Islands With Total Value Divisible By K](https://leetcode.comcount-islands-with-total-value-divisible-by-k/) | [Code](./3823-count-islands-with-total-value-divisible-by-k) | Python 3 |
+| 3869 | [Smallest Index With Digit Sum Equal To Index](https://leetcode.comsmallest-index-with-digit-sum-equal-to-index/) | [Code](./3869-smallest-index-with-digit-sum-equal-to-index) | Python 3 |
+| 3938 | [Twisted Mirror Path Count](https://leetcode.comtwisted-mirror-path-count/) | [Code](./3938-twisted-mirror-path-count) | TypeScript |
+| 4041 | [Climbing Stairs Ii](https://leetcode.comclimbing-stairs-ii/) | [Code](./4041-climbing-stairs-ii) | Python 3 |
+| 4104 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.comshortest-path-with-at-most-k-consecutive-identical-characters/) | [Code](./4104-shortest-path-with-at-most-k-consecutive-identical-characters) | Java |
+| 4116 | [Minimum Moves To Equal Array Elements Iii](https://leetcode.comminimum-moves-to-equal-array-elements-iii/) | [Code](./4116-minimum-moves-to-equal-array-elements-iii) | Python 3 |
+| 4147 | [Minimum Cost To Acquire Required Items](https://leetcode.comminimum-cost-to-acquire-required-items/) | [Code](./4147-minimum-cost-to-acquire-required-items) | Python 3 |
+| 4205 | [Minimum Xor Path In A Grid](https://leetcode.comminimum-xor-path-in-a-grid/) | [Code](./4205-minimum-xor-path-in-a-grid) | Python 3 |
+| 4209 | [Palindromic Path Queries In A Tree](https://leetcode.compalindromic-path-queries-in-a-tree/) | [Code](./4209-palindromic-path-queries-in-a-tree) | Python 3 |
+| 4342 | [Create Grid With Exactly One Path](https://leetcode.comcreate-grid-with-exactly-one-path/) | [Code](./4342-create-grid-with-exactly-one-path) | Python 3 |
+<!-- END_SOLUTIONS -->
