@@ -1,31 +1,65 @@
-
 import os
+import re
 
-# File extensions to count as solutions
-EXTENSIONS = ('.py', '.cpp', '.java', '.js', '.ts', '.c', '.go', '.rs')
-IGNORE_DIRS = {'.git', '.github'}
+LANG_MAP = {
+    '.py': 'Python 3',
+    '.sql': 'MySQL',
+    '.cpp': 'C++',
+    '.java': 'Java',
+    '.c': 'C',
+    '.js': 'JavaScript',
+    '.ts': 'TypeScript',
+    '.go': 'Go',
+    '.rs': 'Rust'
+}
 
-solutions = []
+problems = []
 
-for root, dirs, files in os.walk('.'):
-    dirs[:] = [d for d in dirs if d not in IGNORE_DIRS]
-    for file in sorted(files):
-        if file.endswith(EXTENSIONS):
-            filepath = os.path.join(root, file).replace('\\', '/').lstrip('./')
-            name = os.path.splitext(file)[0].replace('-', ' ').replace('_', ' ').title()
-            lang = os.path.splitext(file)[1].lstrip('.').upper()
-            solutions.append((name, lang, filepath))
+for entry in os.listdir('.'):
+    # Match folders starting with problem numbers like "1-two-sum"
+    match = re.match(r'^(\d+)-(.+)$', entry)
+    if os.path.isdir(entry) and match:
+        num = int(match.group(1))
+        slug = match.group(2)
+        title = slug.replace('-', ' ').title()
+        
+        # Detect solution language(s) inside the folder
+        langs = []
+        for file in os.listdir(entry):
+            ext = os.path.splitext(file)[1].lower()
+            if ext in LANG_MAP:
+                langs.append(LANG_MAP[ext])
+        
+        lang_str = ', '.join(sorted(set(langs))) if langs else 'Unknown'
+        leetcode_url = f"https://leetcode.com{slug}/"
+        
+        problems.append((num, title, leetcode_url, entry, lang_str))
 
-readme_content = f"""# LeetCode Solutions
+# Sort problems numerically by LeetCode ID
+problems.sort(key=lambda x: x[0])
 
-Total Problems Solved: **{len(solutions)}**
+# Build Markdown section
+lines = [
+    f"**Total Problems Solved:** {len(problems)}\n",
+    "| # | Problem | Solution | Language |",
+    "| :--- | :--- | :--- | :--- |"
+]
 
-| # | Problem | Language | Solution |
-|---|---------|----------|----------|
-"""
+for num, title, lc_url, folder, lang in problems:
+    lines.append(f"| {num} | [{title}]({lc_url}) | [Code](./{folder}) | {lang} |")
 
-for idx, (name, lang, path) in enumerate(solutions, 1):
-    readme_content += f"| {idx} | {name} | {lang} | [Code]({path}) |\n"
+generated_block = "<!-- START_SOLUTIONS -->\n" + "\n".join(lines) + "\n<!-- END_SOLUTIONS -->"
+
+# Inject into existing README.md
+with open('README.md', 'r', encoding='utf-8') as f:
+    readme = f.read()
+
+updated_readme = re.sub(
+    r'<!-- START_SOLUTIONS -->.*?<!-- END_SOLUTIONS -->',
+    generated_block,
+    readme,
+    flags=re.DOTALL
+)
 
 with open('README.md', 'w', encoding='utf-8') as f:
-    f.write(readme_content)
+    f.write(updated_readme)
