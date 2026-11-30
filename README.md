@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 69 | **Synced in Repo:** 69
+**LeetCode Profile Solved:** 70 | **Synced in Repo:** 70
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -102,6 +102,7 @@ Total Problems Solved: **59**
 | 596 | [Classes With At Least 5 Students](https://leetcode.comclasses-with-at-least-5-students/) | [Code](./596-classes-with-at-least-5-students) | MySQL |
 | 792 | [Binary Search](https://leetcode.combinary-search/) | [Code](./792-binary-search) | Python 3 |
 | 1396 | [Count Servers That Communicate](https://leetcode.comcount-servers-that-communicate/) | [Code](./1396-count-servers-that-communicate) | Python 3 |
+| 1459 | [Apply Discount Every N Orders](https://leetcode.comapply-discount-every-n-orders/) | [Code](./1459-apply-discount-every-n-orders) | Python 3 |
 | 1477 | [Product Of The Last K Numbers](https://leetcode.comproduct-of-the-last-k-numbers/) | [Code](./1477-product-of-the-last-k-numbers) | Python 3 |
 | 1486 | [Find The Distance Value Between Two Arrays](https://leetcode.comfind-the-distance-value-between-two-arrays/) | [Code](./1486-find-the-distance-value-between-two-arrays) | Python 3 |
 | 1631 | [Number Of Sub Arrays With Odd Sum](https://leetcode.comnumber-of-sub-arrays-with-odd-sum/) | [Code](./1631-number-of-sub-arrays-with-odd-sum) | Python 3 |
