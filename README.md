@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 71 | **Synced in Repo:** 71
+**LeetCode Profile Solved:** 73 | **Synced in Repo:** 73
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -102,6 +102,7 @@ Total Problems Solved: **59**
 | 596 | [Classes With At Least 5 Students](https://leetcode.comclasses-with-at-least-5-students/) | [Code](./596-classes-with-at-least-5-students) | MySQL |
 | 792 | [Binary Search](https://leetcode.combinary-search/) | [Code](./792-binary-search) | Python 3 |
 | 1307 | [Ugly Number Iii](https://leetcode.comugly-number-iii/) | [Code](./1307-ugly-number-iii) | Python 3 |
+| 1308 | [Smallest String With Swaps](https://leetcode.comsmallest-string-with-swaps/) | [Code](./1308-smallest-string-with-swaps) | Python 3 |
 | 1396 | [Count Servers That Communicate](https://leetcode.comcount-servers-that-communicate/) | [Code](./1396-count-servers-that-communicate) | Python 3 |
 | 1459 | [Apply Discount Every N Orders](https://leetcode.comapply-discount-every-n-orders/) | [Code](./1459-apply-discount-every-n-orders) | Python 3 |
 | 1477 | [Product Of The Last K Numbers](https://leetcode.comproduct-of-the-last-k-numbers/) | [Code](./1477-product-of-the-last-k-numbers) | Python 3 |
@@ -141,4 +142,5 @@ Total Problems Solved: **59**
 | 4205 | [Minimum Xor Path In A Grid](https://leetcode.comminimum-xor-path-in-a-grid/) | [Code](./4205-minimum-xor-path-in-a-grid) | Python 3 |
 | 4209 | [Palindromic Path Queries In A Tree](https://leetcode.compalindromic-path-queries-in-a-tree/) | [Code](./4209-palindromic-path-queries-in-a-tree) | Python 3 |
 | 4342 | [Create Grid With Exactly One Path](https://leetcode.comcreate-grid-with-exactly-one-path/) | [Code](./4342-create-grid-with-exactly-one-path) | Python 3 |
+| 4487 | [Find The Mirror Exception](https://leetcode.comfind-the-mirror-exception/) | [Code](./4487-find-the-mirror-exception) | Python 3 |
 <!-- END_SOLUTIONS -->
