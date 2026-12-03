@@ -21,9 +21,7 @@ class Solution:
                     seen_group_edges.add((g_prev, g_curr))
                     group_graph[g_prev].append(g_curr)
                     group_indegree[g_curr] += 1
-        def topo_sort(
-            num_nodes: int, graph: dict, indegree: list[int]
-        ) -> list[int]:
+        def topo_sort(num_nodes: int, graph: dict, indegree: list[int]) -> list[int]:
             q = deque([u for u in range(num_nodes) if indegree[u] == 0])
             order = []
             while q:
