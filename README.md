@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 73 | **Synced in Repo:** 73
+**LeetCode Profile Solved:** 74 | **Synced in Repo:** 74
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -103,6 +103,7 @@ Total Problems Solved: **59**
 | 792 | [Binary Search](https://leetcode.combinary-search/) | [Code](./792-binary-search) | Python 3 |
 | 1307 | [Ugly Number Iii](https://leetcode.comugly-number-iii/) | [Code](./1307-ugly-number-iii) | Python 3 |
 | 1308 | [Smallest String With Swaps](https://leetcode.comsmallest-string-with-swaps/) | [Code](./1308-smallest-string-with-swaps) | Python 3 |
+| 1309 | [Sort Items By Groups Respecting Dependencies](https://leetcode.comsort-items-by-groups-respecting-dependencies/) | [Code](./1309-sort-items-by-groups-respecting-dependencies) | Python 3 |
 | 1396 | [Count Servers That Communicate](https://leetcode.comcount-servers-that-communicate/) | [Code](./1396-count-servers-that-communicate) | Python 3 |
 | 1459 | [Apply Discount Every N Orders](https://leetcode.comapply-discount-every-n-orders/) | [Code](./1459-apply-discount-every-n-orders) | Python 3 |
 | 1477 | [Product Of The Last K Numbers](https://leetcode.comproduct-of-the-last-k-numbers/) | [Code](./1477-product-of-the-last-k-numbers) | Python 3 |
