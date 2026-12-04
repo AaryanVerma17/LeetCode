@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 74 | **Synced in Repo:** 74
+**LeetCode Profile Solved:** 75 | **Synced in Repo:** 75
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -142,6 +142,7 @@ Total Problems Solved: **59**
 | 4147 | [Minimum Cost To Acquire Required Items](https://leetcode.comminimum-cost-to-acquire-required-items/) | [Code](./4147-minimum-cost-to-acquire-required-items) | Python 3 |
 | 4205 | [Minimum Xor Path In A Grid](https://leetcode.comminimum-xor-path-in-a-grid/) | [Code](./4205-minimum-xor-path-in-a-grid) | Python 3 |
 | 4209 | [Palindromic Path Queries In A Tree](https://leetcode.compalindromic-path-queries-in-a-tree/) | [Code](./4209-palindromic-path-queries-in-a-tree) | Python 3 |
+| 4264 | [First Matching Character From Both Ends](https://leetcode.comfirst-matching-character-from-both-ends/) | [Code](./4264-first-matching-character-from-both-ends) | Python 3 |
 | 4342 | [Create Grid With Exactly One Path](https://leetcode.comcreate-grid-with-exactly-one-path/) | [Code](./4342-create-grid-with-exactly-one-path) | Python 3 |
 | 4487 | [Find The Mirror Exception](https://leetcode.comfind-the-mirror-exception/) | [Code](./4487-find-the-mirror-exception) | Python 3 |
 <!-- END_SOLUTIONS -->
