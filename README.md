@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 75 | **Synced in Repo:** 75
+**LeetCode Profile Solved:** 76 | **Synced in Repo:** 76
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -134,6 +134,7 @@ Total Problems Solved: **59**
 | 3745 | [Maximum Number Of Items From Sale Ii](https://leetcode.commaximum-number-of-items-from-sale-ii/) | [Code](./3745-maximum-number-of-items-from-sale-ii) | Python 3 |
 | 3811 | [Reverse Degree Of A String](https://leetcode.comreverse-degree-of-a-string/) | [Code](./3811-reverse-degree-of-a-string) | Python 3 |
 | 3823 | [Count Islands With Total Value Divisible By K](https://leetcode.comcount-islands-with-total-value-divisible-by-k/) | [Code](./3823-count-islands-with-total-value-divisible-by-k) | Python 3 |
+| 3860 | [Resulting String After Adjacent Removals](https://leetcode.comresulting-string-after-adjacent-removals/) | [Code](./3860-resulting-string-after-adjacent-removals) | Python 3 |
 | 3869 | [Smallest Index With Digit Sum Equal To Index](https://leetcode.comsmallest-index-with-digit-sum-equal-to-index/) | [Code](./3869-smallest-index-with-digit-sum-equal-to-index) | Python 3 |
 | 3938 | [Twisted Mirror Path Count](https://leetcode.comtwisted-mirror-path-count/) | [Code](./3938-twisted-mirror-path-count) | TypeScript |
 | 4041 | [Climbing Stairs Ii](https://leetcode.comclimbing-stairs-ii/) | [Code](./4041-climbing-stairs-ii) | Python 3 |
