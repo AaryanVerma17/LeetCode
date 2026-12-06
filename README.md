@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 76 | **Synced in Repo:** 76
+**LeetCode Profile Solved:** 77 | **Synced in Repo:** 77
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -112,6 +112,7 @@ Total Problems Solved: **59**
 | 1710 | [Find Servers That Handled Most Number Of Requests](https://leetcode.comfind-servers-that-handled-most-number-of-requests/) | [Code](./1710-find-servers-that-handled-most-number-of-requests) | Python 3 |
 | 2012 | [Process Tasks Using Servers](https://leetcode.comprocess-tasks-using-servers/) | [Code](./2012-process-tasks-using-servers) | Python 3 |
 | 2198 | [Process Restricted Friend Requests](https://leetcode.comprocess-restricted-friend-requests/) | [Code](./2198-process-restricted-friend-requests) | Python 3 |
+| 2201 | [Valid Arrangement Of Pairs](https://leetcode.comvalid-arrangement-of-pairs/) | [Code](./2201-valid-arrangement-of-pairs) | Python 3 |
 | 2210 | [Find Target Indices After Sorting Array](https://leetcode.comfind-target-indices-after-sorting-array/) | [Code](./2210-find-target-indices-after-sorting-array) | Python 3 |
 | 2243 | [Check If All As Appears Before All Bs](https://leetcode.comcheck-if-all-as-appears-before-all-bs/) | [Code](./2243-check-if-all-as-appears-before-all-bs) | Python 3 |
 | 2361 | [Calculate Digit Sum Of A String](https://leetcode.comcalculate-digit-sum-of-a-string/) | [Code](./2361-calculate-digit-sum-of-a-string) | Python 3 |
