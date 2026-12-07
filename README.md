@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 77 | **Synced in Repo:** 77
+**LeetCode Profile Solved:** 78 | **Synced in Repo:** 78
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -111,6 +111,7 @@ Total Problems Solved: **59**
 | 1631 | [Number Of Sub Arrays With Odd Sum](https://leetcode.comnumber-of-sub-arrays-with-odd-sum/) | [Code](./1631-number-of-sub-arrays-with-odd-sum) | Python 3 |
 | 1710 | [Find Servers That Handled Most Number Of Requests](https://leetcode.comfind-servers-that-handled-most-number-of-requests/) | [Code](./1710-find-servers-that-handled-most-number-of-requests) | Python 3 |
 | 2012 | [Process Tasks Using Servers](https://leetcode.comprocess-tasks-using-servers/) | [Code](./2012-process-tasks-using-servers) | Python 3 |
+| 2191 | [Minimum Number Of Food Buckets To Feed The Hamsters](https://leetcode.comminimum-number-of-food-buckets-to-feed-the-hamsters/) | [Code](./2191-minimum-number-of-food-buckets-to-feed-the-hamsters) | Python 3 |
 | 2198 | [Process Restricted Friend Requests](https://leetcode.comprocess-restricted-friend-requests/) | [Code](./2198-process-restricted-friend-requests) | Python 3 |
 | 2201 | [Valid Arrangement Of Pairs](https://leetcode.comvalid-arrangement-of-pairs/) | [Code](./2201-valid-arrangement-of-pairs) | Python 3 |
 | 2210 | [Find Target Indices After Sorting Array](https://leetcode.comfind-target-indices-after-sorting-array/) | [Code](./2210-find-target-indices-after-sorting-array) | Python 3 |
