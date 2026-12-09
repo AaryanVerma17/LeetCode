@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 79 | **Synced in Repo:** 79
+**LeetCode Profile Solved:** 80 | **Synced in Repo:** 80
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -119,6 +119,7 @@ Total Problems Solved: **59**
 | 2342 | [Minimum Average Difference](https://leetcode.comminimum-average-difference/) | [Code](./2342-minimum-average-difference) | Python 3 |
 | 2361 | [Calculate Digit Sum Of A String](https://leetcode.comcalculate-digit-sum-of-a-string/) | [Code](./2361-calculate-digit-sum-of-a-string) | Python 3 |
 | 2383 | [Add Two Integers](https://leetcode.comadd-two-integers/) | [Code](./2383-add-two-integers) | Python 3 |
+| 2393 | [Match Substring After Replacement](https://leetcode.commatch-substring-after-replacement/) | [Code](./2393-match-substring-after-replacement) | Python 3 |
 | 2496 | [Count Days Spent Together](https://leetcode.comcount-days-spent-together/) | [Code](./2496-count-days-spent-together) | Python 3 |
 | 2706 | [Minimum Score By Changing Two Elements](https://leetcode.comminimum-score-by-changing-two-elements/) | [Code](./2706-minimum-score-by-changing-two-elements) | Python 3 |
 | 2833 | [Count Zero Request Servers](https://leetcode.comcount-zero-request-servers/) | [Code](./2833-count-zero-request-servers) | Python 3 |
