@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 80 | **Synced in Repo:** 80
+**LeetCode Profile Solved:** 81 | **Synced in Repo:** 81
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -149,5 +149,6 @@ Total Problems Solved: **59**
 | 4209 | [Palindromic Path Queries In A Tree](https://leetcode.compalindromic-path-queries-in-a-tree/) | [Code](./4209-palindromic-path-queries-in-a-tree) | Python 3 |
 | 4264 | [First Matching Character From Both Ends](https://leetcode.comfirst-matching-character-from-both-ends/) | [Code](./4264-first-matching-character-from-both-ends) | Python 3 |
 | 4342 | [Create Grid With Exactly One Path](https://leetcode.comcreate-grid-with-exactly-one-path/) | [Code](./4342-create-grid-with-exactly-one-path) | Python 3 |
+| 4346 | [Subsequence After One Replacement](https://leetcode.comsubsequence-after-one-replacement/) | [Code](./4346-subsequence-after-one-replacement) | Python 3 |
 | 4487 | [Find The Mirror Exception](https://leetcode.comfind-the-mirror-exception/) | [Code](./4487-find-the-mirror-exception) | Python 3 |
 <!-- END_SOLUTIONS -->
