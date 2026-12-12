@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 81 | **Synced in Repo:** 81
+**LeetCode Profile Solved:** 82 | **Synced in Repo:** 82
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -142,6 +142,7 @@ Total Problems Solved: **59**
 | 3869 | [Smallest Index With Digit Sum Equal To Index](https://leetcode.comsmallest-index-with-digit-sum-equal-to-index/) | [Code](./3869-smallest-index-with-digit-sum-equal-to-index) | Python 3 |
 | 3938 | [Twisted Mirror Path Count](https://leetcode.comtwisted-mirror-path-count/) | [Code](./3938-twisted-mirror-path-count) | TypeScript |
 | 4041 | [Climbing Stairs Ii](https://leetcode.comclimbing-stairs-ii/) | [Code](./4041-climbing-stairs-ii) | Python 3 |
+| 4101 | [Maximum Product Of Three Elements After One Replacement](https://leetcode.commaximum-product-of-three-elements-after-one-replacement/) | [Code](./4101-maximum-product-of-three-elements-after-one-replacement) | Python 3 |
 | 4104 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.comshortest-path-with-at-most-k-consecutive-identical-characters/) | [Code](./4104-shortest-path-with-at-most-k-consecutive-identical-characters) | Java |
 | 4116 | [Minimum Moves To Equal Array Elements Iii](https://leetcode.comminimum-moves-to-equal-array-elements-iii/) | [Code](./4116-minimum-moves-to-equal-array-elements-iii) | Python 3 |
 | 4147 | [Minimum Cost To Acquire Required Items](https://leetcode.comminimum-cost-to-acquire-required-items/) | [Code](./4147-minimum-cost-to-acquire-required-items) | Python 3 |
