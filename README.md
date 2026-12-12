@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 82 | **Synced in Repo:** 82
+**LeetCode Profile Solved:** 83 | **Synced in Repo:** 83
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -100,6 +100,7 @@ Total Problems Solved: **59**
 | 586 | [Customer Placing The Largest Number Of Orders](https://leetcode.comcustomer-placing-the-largest-number-of-orders/) | [Code](./586-customer-placing-the-largest-number-of-orders) | MySQL |
 | 595 | [Big Countries](https://leetcode.combig-countries/) | [Code](./595-big-countries) | MySQL |
 | 596 | [Classes With At Least 5 Students](https://leetcode.comclasses-with-at-least-5-students/) | [Code](./596-classes-with-at-least-5-students) | MySQL |
+| 628 | [Maximum Product Of Three Numbers](https://leetcode.commaximum-product-of-three-numbers/) | [Code](./628-maximum-product-of-three-numbers) | Python 3 |
 | 792 | [Binary Search](https://leetcode.combinary-search/) | [Code](./792-binary-search) | Python 3 |
 | 1307 | [Ugly Number Iii](https://leetcode.comugly-number-iii/) | [Code](./1307-ugly-number-iii) | Python 3 |
 | 1308 | [Smallest String With Swaps](https://leetcode.comsmallest-string-with-swaps/) | [Code](./1308-smallest-string-with-swaps) | Python 3 |
