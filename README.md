@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 83 | **Synced in Repo:** 83
+**LeetCode Profile Solved:** 84 | **Synced in Repo:** 84
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -111,6 +111,7 @@ Total Problems Solved: **59**
 | 1486 | [Find The Distance Value Between Two Arrays](https://leetcode.comfind-the-distance-value-between-two-arrays/) | [Code](./1486-find-the-distance-value-between-two-arrays) | Python 3 |
 | 1631 | [Number Of Sub Arrays With Odd Sum](https://leetcode.comnumber-of-sub-arrays-with-odd-sum/) | [Code](./1631-number-of-sub-arrays-with-odd-sum) | Python 3 |
 | 1710 | [Find Servers That Handled Most Number Of Requests](https://leetcode.comfind-servers-that-handled-most-number-of-requests/) | [Code](./1710-find-servers-that-handled-most-number-of-requests) | Python 3 |
+| 1954 | [Replace All Digits With Characters](https://leetcode.comreplace-all-digits-with-characters/) | [Code](./1954-replace-all-digits-with-characters) | Python 3 |
 | 2012 | [Process Tasks Using Servers](https://leetcode.comprocess-tasks-using-servers/) | [Code](./2012-process-tasks-using-servers) | Python 3 |
 | 2191 | [Minimum Number Of Food Buckets To Feed The Hamsters](https://leetcode.comminimum-number-of-food-buckets-to-feed-the-hamsters/) | [Code](./2191-minimum-number-of-food-buckets-to-feed-the-hamsters) | Python 3 |
 | 2198 | [Process Restricted Friend Requests](https://leetcode.comprocess-restricted-friend-requests/) | [Code](./2198-process-restricted-friend-requests) | Python 3 |
