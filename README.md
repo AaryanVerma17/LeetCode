@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 84 | **Synced in Repo:** 84
+**LeetCode Profile Solved:** 85 | **Synced in Repo:** 85
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -114,6 +114,7 @@ Total Problems Solved: **59**
 | 1954 | [Replace All Digits With Characters](https://leetcode.comreplace-all-digits-with-characters/) | [Code](./1954-replace-all-digits-with-characters) | Python 3 |
 | 2012 | [Process Tasks Using Servers](https://leetcode.comprocess-tasks-using-servers/) | [Code](./2012-process-tasks-using-servers) | Python 3 |
 | 2191 | [Minimum Number Of Food Buckets To Feed The Hamsters](https://leetcode.comminimum-number-of-food-buckets-to-feed-the-hamsters/) | [Code](./2191-minimum-number-of-food-buckets-to-feed-the-hamsters) | Python 3 |
+| 2193 | [Count Fertile Pyramids In A Land](https://leetcode.comcount-fertile-pyramids-in-a-land/) | [Code](./2193-count-fertile-pyramids-in-a-land) | Unknown |
 | 2198 | [Process Restricted Friend Requests](https://leetcode.comprocess-restricted-friend-requests/) | [Code](./2198-process-restricted-friend-requests) | Python 3 |
 | 2201 | [Valid Arrangement Of Pairs](https://leetcode.comvalid-arrangement-of-pairs/) | [Code](./2201-valid-arrangement-of-pairs) | Python 3 |
 | 2210 | [Find Target Indices After Sorting Array](https://leetcode.comfind-target-indices-after-sorting-array/) | [Code](./2210-find-target-indices-after-sorting-array) | Python 3 |
