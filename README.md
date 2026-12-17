@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 87 | **Synced in Repo:** 87
+**LeetCode Profile Solved:** 88 | **Synced in Repo:** 88
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -153,6 +153,7 @@ Total Problems Solved: **59**
 | 4147 | [Minimum Cost To Acquire Required Items](https://leetcode.comminimum-cost-to-acquire-required-items/) | [Code](./4147-minimum-cost-to-acquire-required-items) | Python 3 |
 | 4205 | [Minimum Xor Path In A Grid](https://leetcode.comminimum-xor-path-in-a-grid/) | [Code](./4205-minimum-xor-path-in-a-grid) | Python 3 |
 | 4209 | [Palindromic Path Queries In A Tree](https://leetcode.compalindromic-path-queries-in-a-tree/) | [Code](./4209-palindromic-path-queries-in-a-tree) | Python 3 |
+| 4230 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.comlongest-arithmetic-sequence-after-changing-at-most-one-element/) | [Code](./4230-longest-arithmetic-sequence-after-changing-at-most-one-element) | Python 3 |
 | 4264 | [First Matching Character From Both Ends](https://leetcode.comfirst-matching-character-from-both-ends/) | [Code](./4264-first-matching-character-from-both-ends) | Python 3 |
 | 4342 | [Create Grid With Exactly One Path](https://leetcode.comcreate-grid-with-exactly-one-path/) | [Code](./4342-create-grid-with-exactly-one-path) | Python 3 |
 | 4346 | [Subsequence After One Replacement](https://leetcode.comsubsequence-after-one-replacement/) | [Code](./4346-subsequence-after-one-replacement) | Python 3 |
