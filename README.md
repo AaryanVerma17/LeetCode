@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 88 | **Synced in Repo:** 88
+**LeetCode Profile Solved:** 89 | **Synced in Repo:** 89
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -140,6 +140,7 @@ Total Problems Solved: **59**
 | 3717 | [Minimum Operations To Make Elements Within K Subarrays Equal](https://leetcode.comminimum-operations-to-make-elements-within-k-subarrays-equal/) | [Code](./3717-minimum-operations-to-make-elements-within-k-subarrays-equal) | Java |
 | 3742 | [Maximum Number Of Items From Sale I](https://leetcode.commaximum-number-of-items-from-sale-i/) | [Code](./3742-maximum-number-of-items-from-sale-i) | Python 3 |
 | 3745 | [Maximum Number Of Items From Sale Ii](https://leetcode.commaximum-number-of-items-from-sale-ii/) | [Code](./3745-maximum-number-of-items-from-sale-ii) | Python 3 |
+| 3765 | [Minimum Cost To Divide Array Into Subarrays](https://leetcode.comminimum-cost-to-divide-array-into-subarrays/) | [Code](./3765-minimum-cost-to-divide-array-into-subarrays) | Python 3 |
 | 3811 | [Reverse Degree Of A String](https://leetcode.comreverse-degree-of-a-string/) | [Code](./3811-reverse-degree-of-a-string) | Python 3 |
 | 3823 | [Count Islands With Total Value Divisible By K](https://leetcode.comcount-islands-with-total-value-divisible-by-k/) | [Code](./3823-count-islands-with-total-value-divisible-by-k) | Python 3 |
 | 3860 | [Resulting String After Adjacent Removals](https://leetcode.comresulting-string-after-adjacent-removals/) | [Code](./3860-resulting-string-after-adjacent-removals) | Python 3 |
