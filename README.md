@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 92 | **Synced in Repo:** 92
+**LeetCode Profile Solved:** 93 | **Synced in Repo:** 93
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -123,6 +123,7 @@ Total Problems Solved: **59**
 | 2210 | [Find Target Indices After Sorting Array](https://leetcode.comfind-target-indices-after-sorting-array/) | [Code](./2210-find-target-indices-after-sorting-array) | Python 3 |
 | 2227 | [Sum Of Subarray Ranges](https://leetcode.comsum-of-subarray-ranges/) | [Code](./2227-sum-of-subarray-ranges) | Python 3 |
 | 2243 | [Check If All As Appears Before All Bs](https://leetcode.comcheck-if-all-as-appears-before-all-bs/) | [Code](./2243-check-if-all-as-appears-before-all-bs) | Python 3 |
+| 2340 | [Total Appeal Of A String](https://leetcode.comtotal-appeal-of-a-string/) | [Code](./2340-total-appeal-of-a-string) | Python 3 |
 | 2342 | [Minimum Average Difference](https://leetcode.comminimum-average-difference/) | [Code](./2342-minimum-average-difference) | Python 3 |
 | 2361 | [Calculate Digit Sum Of A String](https://leetcode.comcalculate-digit-sum-of-a-string/) | [Code](./2361-calculate-digit-sum-of-a-string) | Python 3 |
 | 2383 | [Add Two Integers](https://leetcode.comadd-two-integers/) | [Code](./2383-add-two-integers) | Python 3 |
