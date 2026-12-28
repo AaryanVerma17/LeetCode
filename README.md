@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 96 | **Synced in Repo:** 96
+**LeetCode Profile Solved:** 97 | **Synced in Repo:** 97
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -163,6 +163,7 @@ Total Problems Solved: **59**
 | 4230 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.comlongest-arithmetic-sequence-after-changing-at-most-one-element/) | [Code](./4230-longest-arithmetic-sequence-after-changing-at-most-one-element) | Python 3 |
 | 4264 | [First Matching Character From Both Ends](https://leetcode.comfirst-matching-character-from-both-ends/) | [Code](./4264-first-matching-character-from-both-ends) | Python 3 |
 | 4275 | [Traffic Signal Color](https://leetcode.comtraffic-signal-color/) | [Code](./4275-traffic-signal-color) | Python 3 |
+| 4330 | [Minimum Lights To Illuminate A Road](https://leetcode.comminimum-lights-to-illuminate-a-road/) | [Code](./4330-minimum-lights-to-illuminate-a-road) | Python 3 |
 | 4342 | [Create Grid With Exactly One Path](https://leetcode.comcreate-grid-with-exactly-one-path/) | [Code](./4342-create-grid-with-exactly-one-path) | Python 3 |
 | 4346 | [Subsequence After One Replacement](https://leetcode.comsubsequence-after-one-replacement/) | [Code](./4346-subsequence-after-one-replacement) | Python 3 |
 | 4487 | [Find The Mirror Exception](https://leetcode.comfind-the-mirror-exception/) | [Code](./4487-find-the-mirror-exception) | Python 3 |
