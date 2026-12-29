@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 97 | **Synced in Repo:** 97
+**LeetCode Profile Solved:** 98 | **Synced in Repo:** 98
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -149,6 +149,7 @@ Total Problems Solved: **59**
 | 3765 | [Minimum Cost To Divide Array Into Subarrays](https://leetcode.comminimum-cost-to-divide-array-into-subarrays/) | [Code](./3765-minimum-cost-to-divide-array-into-subarrays) | Python 3 |
 | 3811 | [Reverse Degree Of A String](https://leetcode.comreverse-degree-of-a-string/) | [Code](./3811-reverse-degree-of-a-string) | Python 3 |
 | 3823 | [Count Islands With Total Value Divisible By K](https://leetcode.comcount-islands-with-total-value-divisible-by-k/) | [Code](./3823-count-islands-with-total-value-divisible-by-k) | Python 3 |
+| 3826 | [Maximum Profit From Valid Topological Order In Dag](https://leetcode.commaximum-profit-from-valid-topological-order-in-dag/) | [Code](./3826-maximum-profit-from-valid-topological-order-in-dag) | Python 3 |
 | 3860 | [Resulting String After Adjacent Removals](https://leetcode.comresulting-string-after-adjacent-removals/) | [Code](./3860-resulting-string-after-adjacent-removals) | Python 3 |
 | 3869 | [Smallest Index With Digit Sum Equal To Index](https://leetcode.comsmallest-index-with-digit-sum-equal-to-index/) | [Code](./3869-smallest-index-with-digit-sum-equal-to-index) | Python 3 |
 | 3938 | [Twisted Mirror Path Count](https://leetcode.comtwisted-mirror-path-count/) | [Code](./3938-twisted-mirror-path-count) | TypeScript |
