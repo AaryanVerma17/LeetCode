@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 98 | **Synced in Repo:** 98
+**LeetCode Profile Solved:** 99 | **Synced in Repo:** 99
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -117,6 +117,7 @@ Total Problems Solved: **59**
 | 2012 | [Process Tasks Using Servers](https://leetcode.comprocess-tasks-using-servers/) | [Code](./2012-process-tasks-using-servers) | Python 3 |
 | 2093 | [Check If String Is A Prefix Of Array](https://leetcode.comcheck-if-string-is-a-prefix-of-array/) | [Code](./2093-check-if-string-is-a-prefix-of-array) | Python 3 |
 | 2103 | [Find All Groups Of Farmland](https://leetcode.comfind-all-groups-of-farmland/) | [Code](./2103-find-all-groups-of-farmland) | Python 3 |
+| 2163 | [Kth Distinct String In An Array](https://leetcode.comkth-distinct-string-in-an-array/) | [Code](./2163-kth-distinct-string-in-an-array) | Python 3 |
 | 2184 | [Check If An Original String Exists Given Two Encoded Strings](https://leetcode.comcheck-if-an-original-string-exists-given-two-encoded-strings/) | [Code](./2184-check-if-an-original-string-exists-given-two-encoded-strings) | Python 3 |
 | 2191 | [Minimum Number Of Food Buckets To Feed The Hamsters](https://leetcode.comminimum-number-of-food-buckets-to-feed-the-hamsters/) | [Code](./2191-minimum-number-of-food-buckets-to-feed-the-hamsters) | Python 3 |
 | 2193 | [Count Fertile Pyramids In A Land](https://leetcode.comcount-fertile-pyramids-in-a-land/) | [Code](./2193-count-fertile-pyramids-in-a-land) | Unknown |
