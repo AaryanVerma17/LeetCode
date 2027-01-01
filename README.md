@@ -66,7 +66,7 @@ Total Problems Solved: **59**
 
 
 <!-- START_SOLUTIONS -->
-**LeetCode Profile Solved:** 100 | **Synced in Repo:** 100
+**LeetCode Profile Solved:** 101 | **Synced in Repo:** 101
 
 | # | Problem | Solution | Language |
 | :--- | :--- | :--- | :--- |
@@ -91,6 +91,7 @@ Total Problems Solved: **59**
 | 217 | [Contains Duplicate](https://leetcode.comcontains-duplicate/) | [Code](./217-contains-duplicate) | Python 3 |
 | 231 | [Power Of Two](https://leetcode.compower-of-two/) | [Code](./231-power-of-two) | Python 3 |
 | 242 | [Valid Anagram](https://leetcode.comvalid-anagram/) | [Code](./242-valid-anagram) | Python 3 |
+| 278 | [First Bad Version](https://leetcode.comfirst-bad-version/) | [Code](./278-first-bad-version) | Python 3 |
 | 319 | [Bulb Switcher](https://leetcode.combulb-switcher/) | [Code](./319-bulb-switcher) | Python 3 |
 | 326 | [Power Of Three](https://leetcode.compower-of-three/) | [Code](./326-power-of-three) | Python 3 |
 | 342 | [Power Of Four](https://leetcode.compower-of-four/) | [Code](./342-power-of-four) | Python 3 |
